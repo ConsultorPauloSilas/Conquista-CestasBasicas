@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conquista Cestas Básicas - Qualidade Garantida</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-image">
+                        <!-- Usamos a imagem local ConquistaCesta.png como logotipo para evitar dependências externas -->
+                        <img src="ConquistaCesta.png" alt="Conquista Cestas Básicas Logo" />
+                    </div>
+                    <div class="logo-text">
+                        <h1>CONQUISTA</h1>
+                        <span>Cestas Básicas</span>
+                    </div>
+                </div>
+                <nav class="nav">
+                    <a href="#home" class="nav-link">Início</a>
+                    <a href="#cestas" class="nav-link">Cestas</a>
+                    <a href="#personalizacao" class="nav-link">Personalização</a>
+                    <a href="#contato" class="nav-link">Contato</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-logo">
+                    <!-- Logotipo local também na seção de destaque -->
+                    <img src="ConquistaCesta.png" alt="Conquista Cestas Básicas Logo" />
+                </div>
+                <h1 class="hero-title">TIPOS DE CESTAS BÁSICAS</h1>
+                <p class="hero-subtitle">Qualidade garantida para sua família e empresa!</p>
+                <div class="hero-features">
+                    <div class="feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Produtos Selecionados</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-truck"></i>
+                        <span>Entrega Rápida</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-star"></i>
+                        <span>Melhor Qualidade</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catálogo de Cestas -->
+    <section id="cestas" class="cestas-section">
+        <div class="container">
+            <h2 class="section-title">Nossas Cestas Básicas</h2>
+            <p class="section-subtitle">Escolha a cesta ideal para suas necessidades</p>
+            
+            <div class="cestas-grid">
+                <!-- Nova Transporte -->
+                <div class="cesta-card premium" data-cesta="nova-transporte">
+                    <div class="card-header">
+                        <div class="card-badge">Premium</div>
+                        <h3 class="card-title">NOVA TRANSPORTE</h3>
+                        <div class="card-price">R$ 248,00</div>
+                    </div>
+                    <div class="card-body">
+                        <div class="produtos-preview">
+                            <div class="produto-item">
+                                <i class="fas fa-seedling"></i>
+                                <span>02 Arroz Agulinha Tipo 1 - 5kg</span>
+                            </div>
+                            <div class="produto-item">
+                                <i class="fas fa-circle"></i>
+                                <span>04 Feijão Carioca Tipo 1 - 1kg</span>
+                            </div>
+                            <div class="produto-item">
+                                <i class="fas fa-cube"></i>
+                                <span>04 Açúcar Refinado - 1kg</span>
+                            </div>
+                            <div class="mais-produtos">
+                                <span>+13 produtos</span>
+                            </div>
+                        </div>
+                        <button class="btn btn--primary ver-detalhes">Ver Detalhes</button>
+                    </div>
+                </div>
+
+                <!-- Transporte -->
+                <div class="cesta-card popular" data-cesta="transporte">
+                    <div class="card-header">
+                        <div class="card-badge popular-badge">Popular</div>
+                        <h3 class="card-title">TRANSPORTE</h3>
+                        <div class="card-price">R$ 210,00</div>
+                    </div>
+                    <div class="card-body">
+                        <div class="produtos-preview">
+                            <div class="produto-item">
+                                <i class="fas fa-seedling"></i>
+                                <span>02 Arroz Agulinha tipo 1 - 5kg</span>
+                            </div>
+                            <div class="produto-item">
+                                <i class="fas fa-circle"></i>
+                                <span>04 Feijão Carioca tipo 1 - 1kg</span>
+                            </div>
+                            <div class="produto-item">
+                                <i class="fas fa-cube"></i>
+                                <span>04 Açúcar Refinado - 1kg</span>
+                            </div>
+                            <div class="mais-produtos">
+                                <span>+14 produtos</span>
+                            </div>
+                        </div>
+                        <button class="btn btn--primary ver-detalhes">Ver Detalhes</button>
+                    </div>
+                </div>
+
+                <!-- Sorocabana -->
+                <div class="cesta-card" data-cesta="sorocabana">
+                    <div class="card-header">
+                        <h3 class="card-title">SOROCABANA</h3>
+                        <div class="card-price">R$ 155,00</div>
+                    </div>
+                    <div class="card-body">
+                        <div class="produtos-preview">
+                            <div class="produto-item">
+                                <i class="fas fa-seedling"></i>
+                                <span>02 Arroz Agulinha tipo 1 - 5kg</span>
+                            </div>
+                            <div class="produto-item">
+                                <i class="fas fa-circle"></i>
+                                <span>03 Feijão Carioca tipo 1 - 1kg</span>
+                            </div>
+                            <div class="produto-item">
+                                <i class="fas fa-cube"></i>
+                                <span>03 Açúcar Refinado - 1kg</span>
+                            </div>
+                            <div class="mais-produtos">
+                                <span>+10 produtos</span>
+                            </div>
+                        </div>
+                        <button class="btn btn--primary ver-detalhes">Ver Detalhes</button>
+                    </div>
+                </div>
+
+                <!-- Comercial -->
+                <div class="cesta-card" data-cesta="comercial">
+                    <div class="card-header">
+                        <h3 class="card-title">COMERCIAL</h3>
+                        <div class="card-price">R$ 140,00</div>
+                    </div>
+                    <div class="card-body">
+                        <div class="produtos-preview">
+                            <div class="produto-item">
+                                <i class="fas fa-seedling"></i>
+                                <!-- Ajustado para refletir a descrição completa do item conforme o documento de composição -->
+                                <span>02 Arroz Agulinha Tipo 1 - 5kg</span>
+                            </div>
+                            <div class="produto-item">
+                                <i class="fas fa-circle"></i>
+                                <span>02 Feijão Carioca tipo 1 - 1kg</span>
+                            </div>
+                            <div class="produto-item">
+                                <i class="fas fa-cube"></i>
+                                <span>04 Açúcar Refinado - 1kg</span>
+                            </div>
+                            <div class="mais-produtos">
+                                <span>+9 produtos</span>
+                            </div>
+                        </div>
+                        <button class="btn btn--primary ver-detalhes">Ver Detalhes</button>
+                    </div>
+                </div>
+
+                <!-- Econômica -->
+                <div class="cesta-card economica" data-cesta="economica">
+                    <div class="card-header">
+                        <div class="card-badge economica-badge">Econômica</div>
+                        <h3 class="card-title">ECONÔMICA</h3>
+                        <div class="card-price">R$ 100,00</div>
+                    </div>
+                    <div class="card-body">
+                        <div class="produtos-preview">
+                            <div class="produto-item">
+                                <i class="fas fa-seedling"></i>
+                                <!-- Ajustado para refletir a descrição completa do item conforme o documento de composição -->
+                                <span>01 Arroz Agulinha Tipo 1 - 5kg</span>
+                            </div>
+                            <div class="produto-item">
+                                <i class="fas fa-circle"></i>
+                                <span>02 Feijão Carioca tipo 1 - 1kg</span>
+                            </div>
+                            <div class="produto-item">
+                                <i class="fas fa-cube"></i>
+                                <span>02 Açúcar Refinado - 1kg</span>
+                            </div>
+                            <div class="mais-produtos">
+                                <span>+11 produtos</span>
+                            </div>
+                        </div>
+                        <button class="btn btn--primary ver-detalhes">Ver Detalhes</button>
+                    </div>
+                </div>
+
+                <!-- Essencial -->
+                <div class="cesta-card essencial" data-cesta="essencial">
+                    <div class="card-header">
+                        <div class="card-badge essencial-badge">Básica</div>
+                        <h3 class="card-title">ESSENCIAL</h3>
+                        <div class="card-price">R$ 80,00</div>
+                    </div>
+                    <div class="card-body">
+                        <div class="produtos-preview">
+                            <div class="produto-item">
+                                <i class="fas fa-seedling"></i>
+                                <span>01 Arroz Agulinha tipo 1 - 5kg</span>
+                            </div>
+                            <div class="produto-item">
+                                <i class="fas fa-circle"></i>
+                                <span>01 Feijão Carioca tipo 1 - 1kg</span>
+                            </div>
+                            <div class="produto-item">
+                                <i class="fas fa-cube"></i>
+                                <span>01 Açúcar Refinado - 1kg</span>
+                            </div>
+                            <div class="mais-produtos">
+                                <span>+9 produtos</span>
+                            </div>
+                        </div>
+                        <button class="btn btn--primary ver-detalhes">Ver Detalhes</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção do Consultor Paulo Silas -->
+    <section id="consultor" class="consultor-section">
+        <div class="container">
+            <div class="consultor-card">
+                <div class="consultor-content">
+                    <div class="consultor-info">
+                        <!-- Foto do consultor Paulo Silas. Recortada para mostrar apenas o busto e armazenada localmente -->
+                        <img src="consultor-paulo.jpg" alt="Foto do consultor Paulo Silas" class="consultor-photo" />
+                        <h2>Paulo Silas Meireles</h2>
+                        <p class="consultor-titulo">Seu consultor especializado com mais de 30 anos de experiência com cestas básicas</p>
+                        <div class="consultor-contatos">
+                            <a href="https://wa.me/5515997572969" class="consultor-contact whatsapp" target="_blank">
+                                <i class="fab fa-whatsapp"></i>
+                                <span>(15) 99757-2969</span>
+                            </a>
+                            <a href="mailto:paulosilas@conquistadistribuidora.com.br" class="consultor-contact email">
+                                <i class="fas fa-envelope"></i>
+                                <span>paulosilas@conquistadistribuidora.com.br</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="consultor-cta">
+                        <button class="btn btn--primary btn--lg consultor-btn" id="consultor-whatsapp">
+                            <i class="fab fa-whatsapp"></i>
+                            Falar com Paulo Silas
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Personalização -->
+    <section id="personalizacao" class="personalizacao-section">
+        <div class="container">
+            <div class="personalizacao-card">
+                <div class="personalizacao-icon">
+                    ✨
+                </div>
+                <h2>Você também pode PERSONALIZAR a sua cesta!</h2>
+                <p>Consulte-nos e monte a cesta ideal para a sua necessidade!</p>
+                <button class="btn btn--primary btn--lg" id="personalizar-btn">
+                    <i class="fab fa-whatsapp"></i>
+                    Solicitar Personalização
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer com informações da empresa -->
+    <footer id="contato" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <!-- Logotipo local no rodapé -->
+                    <img src="ConquistaCesta.png" alt="Conquista Cestas Básicas Logo" />
+                    <h3>CONQUISTA CESTAS BÁSICAS</h3>
+                </div>
+                <div class="footer-info">
+                    <div class="footer-section">
+                        <h4>Endereço</h4>
+                        <p>Rua Elydia Medina Barbosa N°1373, Sala 01 - Éden</p>
+                        <p>CEP: 18086-603 – Sorocaba/SP</p>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Contato</h4>
+                        <p><i class="fas fa-phone"></i> (15) 3326-0763</p>
+                        <p><i class="fas fa-envelope"></i> <a href="mailto:comercial@conquistadistribuidora.com.br" class="footer-link">comercial@conquistadistribuidora.com.br</a></p>
+                        <p><i class="fab fa-instagram"></i> <a href="https://instagram.com/conquista.distribuidora" target="_blank" class="footer-link">@conquista.distribuidora</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal para detalhes das cestas -->
+    <div class="modal hidden" id="modal-detalhes">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modal-titulo"></h3>
+                <button class="modal-close" id="modal-close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="modal-preco" id="modal-preco"></div>
+                <h4>Produtos inclusos:</h4>
+                <div class="produtos-lista" id="produtos-lista"></div>
+                <div class="modal-actions">
+                    <button class="btn btn--primary" id="encomendar-btn">
+                        <i class="fab fa-whatsapp"></i>
+                        Encomendar Agora
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Botão flutuante WhatsApp -->
+    <div class="whatsapp-float" id="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
